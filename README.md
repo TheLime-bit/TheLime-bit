@@ -23,7 +23,6 @@
   <img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20%2B%20MODDING-101A0D?style=for-the-badge&labelColor=030503&logoColor=B7F536" alt="Focus: Software and modding" />
 </p>
 
-
 ---
 
 ### `01 / ABOUT ME`
