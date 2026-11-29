@@ -23,18 +23,6 @@
   <img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20%2B%20MODDING-101A0D?style=for-the-badge&labelColor=030503&logoColor=B7F536" alt="Focus: Software and modding" />
 </p>
 
-<!-- Quick navigation -->
-<p align="center">
-  <a href="#01--about-me">ABOUT</a>
-  &nbsp;//&nbsp;
-  <a href="#02--tech-stack">TECH STACK</a>
-  &nbsp;//&nbsp;
-  <a href="#03--selected-projects">PROJECTS</a>
-  &nbsp;//&nbsp;
-  <a href="#04--currently-exploring">EXPLORING</a>
-  &nbsp;//&nbsp;
-  <a href="#05--github-activity">ACTIVITY</a>
-</p>
 
 ---
 
