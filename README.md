@@ -41,7 +41,7 @@ I'm a developer and game modder interested in building practical software, under
 | Project | Description | Status |
 |---|---|---|
 | **TF2 Asset Finder** | A Python-based tool for indexing Team Fortress 2 assets, searching asset metadata, and tracing dependencies between game files. | already in GameBanana |
-| **DRDV** | A Yoututbe related web application project. | Personal project |
+| **DRDV** | A Youtube related web application project. | Personal project |
 
 ### `04 / CURRENTLY EXPLORING`
 
